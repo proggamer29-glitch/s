@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "hssz_larp",
+  "version": "${version}",
+  "name": "hssz larp client",
+  "description": "A local-only visual roleplay client. Simulated spawner data never changes server state.",
+  "authors": ["hssz"],
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.hssz.larp.HsszLarpClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.6",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
